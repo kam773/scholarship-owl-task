@@ -1,0 +1,7 @@
+# Nuxt build output
+.nuxt
+.output
+
+# Playwright
+playwright-report
+test-results
