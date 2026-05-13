@@ -2,7 +2,7 @@
 
 A full-stack app that helps students track their readiness for higher-ed program applications. Students create a profile, browse programs, and get a personalised checklist with a readiness score and timeline.
 
-[![Watch demo]](https://www.loom.com/share/4c1ca266850041888c36f2d05c1dfbf0)
+[▶ Watch demo on Loom](https://www.loom.com/share/4c1ca266850041888c36f2d05c1dfbf0)
 
 ## Architecture
 
